@@ -1,0 +1,16 @@
+CÓDIGO ROJO: Que no vacíen tu cuenta
+Escape Room de Ciberseguridad Financiera
+
+PARA JUGAR
+1. Abra index.html en un navegador moderno (Chrome, Edge, Firefox).
+2. Lea Cómo jugar y seleccione Iniciar partida.
+3. Complete los seis desafíos y abra la bóveda. No se requiere cuenta, instalación ni conexión a Internet.
+El audio de la llamada depende de la síntesis de voz disponible en el navegador; la transcripción siempre está disponible.
+
+PARA PUBLICAR
+El sitio es estático y autónomo. Coloque index.html en la raíz de cualquier alojamiento de sitios estáticos, por ejemplo un proyecto de Vercel conectado a un repositorio con este archivo. No requiere compilación, servidor de aplicaciones ni variables de entorno. La publicación y el enlace público se gestionan desde la cuenta del titular del alojamiento.
+
+PARA EDITAR
+index.html contiene el HTML, CSS y JavaScript. Puede editarlo con un editor de texto o de código. Las soluciones están en el código fuente: no es un sistema de evaluación de alta seguridad ni una plataforma multiusuario. Cada dispositivo realiza una partida local independiente.
+
+Todos los datos, penalizaciones y saldos son simulados; no existen enlaces bancarios, códigos QR escaneables ni conexiones financieras reales.
